@@ -1,0 +1,86 @@
+
+.message_box .box{
+	margin: 10px 0px;
+    border: 1px solid #2b772e;
+    text-align: center;
+    font-weight: bold;
+    color: #2b772e;
+
+	}
+.table td {
+	border-bottom: #F0F0F0 1px solid;
+	padding: 10px;
+	}
+.cart_div {
+	float:right;
+	font-weight:bold;
+	position:relative;
+	}
+.cart_div a {
+	color:#000;
+	}	
+    .cart_div span {
+        font-size: 12px;
+        line-height: 14px;
+        background: yellow;
+        padding: 2px;
+        border: 2px solid yellow;
+        border-radius: 50%;
+        position: absolute;
+        top: 5px;
+        left: 50px;
+        color:red;
+        width: 20px;
+        height: 20px;
+        text-align: center;
+        }
+.cart .remove {
+    background: none;
+    border: none;
+    color: rebeccapurple;
+    cursor: pointer;
+    padding: 0px;
+	}
+.cart .remove:hover {
+	text-decoration:underline;
+	}
+
+    .menu .card img {
+        width: 200px;
+        height: 120px;
+        margin-bottom: 20px;
+        border-radius: 0%;
+        object-fit: cover;
+      }
+      .price {
+        color: grey;
+        font-size: 22px;
+      }
+      
+      .card button {
+        border: none;
+        outline: 0;
+        padding: 12px;
+        color:yellow;
+        background-color: #000;
+        text-align: center;
+        cursor: pointer;
+        width: 100%;
+        font-size: 18px;
+      }
+      
+      .card button:hover {
+        background: #117964;
+          transition: background 0.3s ease-in-out;
+      }
+      
+      
+      
+      .cards .card p {
+        padding: 0 15px;
+        margin-top: 5px;
+      }
+      
+      
+      
+      

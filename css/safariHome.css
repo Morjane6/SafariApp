@@ -1,0 +1,115 @@
+.homepage {
+    height: 85vh;
+    width: 100%;
+    position: relative;
+    background-position: center 65%;
+    background-size: cover;
+    background-attachment: fixed;
+    
+  }
+  
+  .background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    z-index: -1; /* This places the image behind the content */
+  }
+  
+  .homepage::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.2);
+  }
+  
+  .homepage .content {
+    display: flex;
+    height: 50%;
+    z-index: 3;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  
+  .homepage .content h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: 'Lobster', Cursive;
+    color:aliceblue;
+    
+    
+  }
+  
+  .homepage .content .text {
+    margin-bottom: 30px;
+    color:aliceblue;
+    font-size: 35px;
+    text-align: center;
+    
+  }
+  
+ 
+  /* ......./Poupelar /......... */
+
+  .menu .card img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+    border-radius: 100%;
+    object-fit: cover;
+  }
+  .price {
+    color: grey;
+    font-size: 22px;
+  }
+  
+  .card button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color:yellow;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+  }
+  
+  .card button:hover {
+    background: #117964;
+      transition: background 0.3s ease-in-out;
+  }
+  
+  
+  
+  .cards .card p {
+    padding: 0 15px;
+    margin-top: 5px;
+  }
+  
+  
+  
+  
+.Eth {
+  color: green;
+}
+
+.iop {
+  color: yellow;
+}
+
+.ian {
+  color: red;
+}
+
+.Somalian {
+  color: rgb(59, 166, 232);
+}
+

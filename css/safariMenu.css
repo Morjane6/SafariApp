@@ -1,0 +1,38 @@
+.menu .card img {
+  width: 200px;
+  height: 120px;
+  margin-bottom: 20px;
+  border-radius: 0%;
+  object-fit: cover;
+}
+.price {
+  color: grey;
+  font-size: 22px;
+}
+
+.card button {
+  border: none;
+  outline: 0;
+  padding: 12px;
+  color:yellow;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+  font-size: 18px;
+}
+
+.card button:hover {
+  background: #117964;
+    transition: background 0.3s ease-in-out;
+}
+
+
+
+.cards .card p {
+  padding: 0 15px;
+  margin-top: 5px;
+}
+
+
+
